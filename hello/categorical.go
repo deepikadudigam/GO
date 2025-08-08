@@ -1,0 +1,1 @@
+type CatalogServer struct() GHFJCGHE
